@@ -1,0 +1,191 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "calculator": "Cost Calculator",
+    "contact": "Contact",
+    "enquire": "WhatsApp Enquiry"
+  },
+  "hero": {
+    "title": "Building Your Vision with Quality and Trust.",
+    "sub": "Professional Residential and Commercial Construction, Planning and Renovation Solutions.",
+    "b1": "Explore Our Services",
+    "b2": "Get a Free Estimate"
+  },
+  "s": {
+    "plans": [
+      "2D & 3D Building Plans",
+      "Clear 2D and 3D plans to visualise your building before work begins."
+    ],
+    "residential": [
+      "Residential Construction",
+      "Homes and residential buildings built with care and quality."
+    ],
+    "commercial": [
+      "Commercial Construction",
+      "Shops, offices and commercial buildings built to your needs."
+    ],
+    "renovation": [
+      "Construction & Renovation",
+      "New construction and renovation of existing buildings."
+    ],
+    "consulting": [
+      "Construction Consulting",
+      "Practical guidance for your construction project."
+    ],
+    "estimation": [
+      "Building Estimations",
+      "Estimates to help you plan your construction budget."
+    ]
+  },
+  "enq": "Enquire on WhatsApp",
+  "more": "View all",
+  "viewServices": "Our Services",
+  "areas": {
+    "title": "Our Service Areas",
+    "subtitle": "We provide construction services in the following locations and nearby areas.",
+    "desc": "Construction services available in this area."
+  },
+  "aboutPrev": {
+    "h": "About SK Construction",
+    "p": "SK Construction is a construction company based in Pollachi, Tamil Nadu, offering building plans, residential and commercial construction, renovation, consulting and estimation."
+  },
+  "why": {
+    "h": "Why Choose Us",
+    "i": [
+      [
+        "Quality-Focused Work",
+        "We care about the quality of every building we work on."
+      ],
+      [
+        "Clear Planning",
+        "Plans and estimates that help you decide with confidence."
+      ],
+      [
+        "Residential & Commercial",
+        "One team for homes, shops and commercial buildings."
+      ],
+      [
+        "Easy to Reach",
+        "Call or message us on WhatsApp any time."
+      ]
+    ]
+  },
+  "featured": "Featured Projects",
+  "calcPrev": {
+    "h": "Estimate Your Construction Cost",
+    "p": "Get an approximate idea of your building cost in a minute."
+  },
+  "calcBtn": "Open Calculator",
+  "learn": "Learn more",
+  "cta": {
+    "h": "Planning to build? Talk to us.",
+    "p": "Send your requirement on WhatsApp and we will contact you."
+  },
+  "about": {
+    "h": "About Us",
+    "intro": "SK Construction is a construction company based in Poosaripatti, Pollachi. We provide 2D & 3D building plans, residential and commercial construction, renovation, consulting and building estimations.",
+    "aH": "Our Approach",
+    "a": "We understand your requirement, plan carefully, estimate clearly and build with attention to quality.",
+    "mH": "Mission",
+    "m": "To deliver reliable, quality construction and planning services to our customers.",
+    "vH": "Vision",
+    "v": "To be a trusted construction partner for homes and businesses in our region.",
+    "qH": "Quality-Focused Work",
+    "q": "Quality is at the centre of how we plan and build.",
+    "cH": "Our Capabilities",
+    "c": [
+      "Residential building construction",
+      "Commercial building construction",
+      "Construction and renovation"
+    ]
+  },
+  "proj": {
+    "h": "Project Gallery",
+    "all": "All Projects",
+    "residential": "Residential",
+    "commercial": "Commercial",
+    "demo": "Demonstration image – not an SK Construction project",
+    "titles": {
+      "1": "Residential building sample",
+      "2": "Modern home sample",
+      "3": "Commercial building sample",
+      "4": "Office building sample"
+    },
+    "desc": "Sample layout. Actual SK Construction projects will be added here.",
+    "loc": "Location",
+    "close": "Close"
+  },
+  "calc": {
+    "h": "Construction Cost Calculator",
+    "type": "Construction Type",
+    "res": "Residential",
+    "com": "Commercial",
+    "area": "Building Area (sq.ft)",
+    "areaPh": "e.g. 1200",
+    "q": "Construction Quality",
+    "basic": "Basic",
+    "standard": "Standard",
+    "premium": "Premium",
+    "fl": "Number of Floors (optional)",
+    "flPh": "e.g. 2",
+    "go": "Calculate",
+    "result": "Estimated Cost",
+    "br": "Cost Breakdown",
+    "rate": "Rate per sq.ft",
+    "built": "Built-up area",
+    "total": "Estimated cost",
+    "notSet": "Our rate for this option will be confirmed on quotation. Please request a quotation on WhatsApp.",
+    "disc": "This is an approximate estimate. Final construction cost depends on design, materials, site conditions and specifications.",
+    "confirm": "Estimate requires confirmation by SK Construction.",
+    "quote": "Request Quotation on WhatsApp",
+    "errArea": "Please enter a valid building area greater than 0.",
+    "errFl": "Floors must be a whole number from 1 to 10."
+  },
+  "contact": {
+    "h": "Contact Us",
+    "phone": "Phone",
+    "alt": "Alternate",
+    "email": "Email",
+    "addr": "Address",
+    "map": "Open in Google Maps",
+    "fh": "Send an Enquiry",
+    "name": "Customer Name",
+    "namePh": "Your name",
+    "ph": "Phone Number",
+    "phPh": "10-digit mobile number",
+    "loc": "Location",
+    "locPh": "Your town / site location",
+    "type": "Construction Type",
+    "area": "Building Area (optional)",
+    "msg": "Message",
+    "msgPh": "Tell us about your requirement",
+    "send": "Send via WhatsApp",
+    "wa": "Chat on WhatsApp",
+    "errName": "Please enter your name.",
+    "errPh": "Please enter a valid 10-digit phone number.",
+    "ok": "Opening WhatsApp with your enquiry…"
+  },
+  "wa": {
+    "hello": "Hello SK Construction, I would like to enquire about your construction services.",
+    "name": "Name",
+    "phone": "Phone",
+    "loc": "Location",
+    "svc": "Service Required",
+    "area": "Building Area",
+    "msg": "Message",
+    "please": "Please contact me.",
+    "type": "Construction Type",
+    "qual": "Quality",
+    "floors": "Floors",
+    "est": "Estimated cost"
+  },
+  "chat": "Chat with Us",
+  "alt": "Alternate number",
+  "top": "Back to top",
+  "foot": "Professional residential and commercial construction, planning and renovation.",
+  "links": "Quick Links",
+  "rights": "All rights reserved."
+}
